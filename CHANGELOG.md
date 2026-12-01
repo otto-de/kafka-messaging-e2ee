@@ -1,3 +1,10 @@
+## [3.1.1](https://github.com/otto-de/kafka-messaging-e2ee/compare/v3.1.0...v3.1.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** bump io.github.jopenlibs:vault-java-driver from 6.2.3 to 7.0.0 ([#141](https://github.com/otto-de/kafka-messaging-e2ee/issues/141)) ([f75ad1d](https://github.com/otto-de/kafka-messaging-e2ee/commit/f75ad1d08898da53c2c1666d287663881964a36f))
+
 # [3.1.0](https://github.com/otto-de/kafka-messaging-e2ee/compare/v3.0.0...v3.1.0) (2026-08-05)
 
 
